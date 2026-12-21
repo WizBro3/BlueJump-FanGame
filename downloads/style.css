@@ -43,7 +43,44 @@ h1{
 .play svg{width:18px;height:18px}
 .play:hover{background:#ffdf80;transform:translateY(-2px)}
 .play:active{transform:translateY(2px)}
-.party{position:absolute;bottom:8%;right:-1.5%;width:58%;height:auto;filter:drop-shadow(0 4px 0 #10132e88) drop-shadow(0 0 7px #241d46a6)}
+.party{
+  position:absolute;bottom:8%;right:-1.5%;width:58%;aspect-ratio:480/112;
+  display:grid;grid-template-columns:repeat(6,1fr);
+  filter:drop-shadow(0 4px 0 #10132e88) drop-shadow(0 0 7px #241d46a6);
+}
+.party span{
+  position:relative;
+  background:url(party.png?3) var(--column) 0 / 600% 700% no-repeat;
+}
+.party span::before,.party span::after{
+  position:absolute;left:50%;transform:translateX(-50%);pointer-events:none;
+  visibility:hidden;
+}
+.party span::before{
+  content:attr(aria-label);bottom:calc(100% + 24px);white-space:nowrap;
+  font:20px/1 var(--pixel);color:#fff5e6;
+  paint-order:stroke fill;-webkit-text-stroke:4px #38171a;text-shadow:0 2px #38171a;
+}
+.party span::after{
+  content:"";bottom:100%;width:24px;height:23px;
+  background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 19'%3E%3Cpath fill='%23590a12' d='M6 0h8v6h6v3L10 19 0 9V6h6z'/%3E%3Cpath fill='%23ff3338' d='M8 2h4v6h5l-7 8-7-8h5z'/%3E%3C/svg%3E");
+}
+.party span:hover,.party:not(:hover) span:focus-visible{
+  animation:walk 640ms steps(1,end) infinite;
+}
+.party span:hover::before,.party span:hover::after,
+.party:not(:hover) span:focus-visible::before,.party:not(:hover) span:focus-visible::after{
+  visibility:visible;
+}
+/* Row zero is idle. Match the two 110/120/90 ms steps of walk-south. */
+@keyframes walk{
+  0%{background-position-y:16.666667%}
+  17.1875%{background-position-y:33.333333%}
+  35.9375%{background-position-y:50%}
+  50%{background-position-y:66.666667%}
+  67.1875%{background-position-y:83.333333%}
+  85.9375%,100%{background-position-y:100%}
+}
 main{padding:22px 0 0}
 section+section{margin-top:40px}
 .bar,h2,.guide,.platform,.caption,.caption a,.toolbar,.save,footer{display:flex;align-items:center}
@@ -126,12 +163,14 @@ dialog::backdrop{background:#030712e8}
 @media(max-width:680px){
  .wrap{width:90%}
  header{background-size:1550px 100%;background-position:49% bottom}
- .sky{height:clamp(330px,70vw,380px);justify-content:center;align-items:flex-start}
+ .sky{height:clamp(330px,204px + 36vw,398px);justify-content:center;align-items:flex-start}
  .sky::before{left:5%}
  .sign{margin:28px 0 0;gap:10px}
  h1{font-size:clamp(46px,11vw,60px);-webkit-text-stroke-width:5px;text-shadow:0 3px #dd9654,0 6px #251b3c,3px 6px #251b3c,-3px 6px #251b3c}
  .play{font-size:20px;padding:12px 18px}
  .party{width:min(110%,510px);right:auto;left:50%;transform:translateX(-50%);bottom:9%}
+ .party span::before{font-size:clamp(12px,3.6vw,18px);bottom:calc(100% + 19px)}
+ .party span::after{width:18px;height:17px}
  main{padding-top:14px}
  h2{font-size:24px;gap:8px}
  h2 svg{width:26px;height:25px}
@@ -160,6 +199,7 @@ dialog::backdrop{background:#030712e8}
  h3{font-size:16px}
 }
 @media(prefers-reduced-motion:reduce){
+ .party span:hover,.party:not(:hover) span:focus-visible{animation:none}
  .sky::before,.sky::after{animation:none}
  .platform{transition:none}
 }
