@@ -1,5 +1,5 @@
 /* The title and section labels use DungGeunMo (public domain). */
-@font-face{font-family:Village;src:url(village.woff) format("woff");font-display:swap}
+@font-face{font-family:Village;src:url(village.woff?2) format("woff");font-display:swap}
 :root{
   color-scheme: dark;
   --gold:#ffdb7e;
@@ -83,9 +83,9 @@ article{overflow:hidden}
 .preview img{display:block;width:100%;height:auto}
 .preview svg,.close{position:absolute;top:12px;right:12px;width:36px;height:36px;padding:8px;background:#090d21cf;border:1px solid #ffffff66;color:white;border-radius:5px}
 .preview:hover svg,.close:hover{color:var(--gold);border-color:var(--gold)}
-.caption{justify-content:space-between;padding:10px 18px 13px}
+.caption{justify-content:space-between;gap:8px;padding:10px 18px 13px}
 h3{font:21px/1.2 var(--pixel)}
-.caption a,.save{gap:7px;font-size:15px;font-weight:bold;padding:8px 0}
+.caption a,.save{white-space:nowrap;gap:7px;font-size:15px;font-weight:bold;padding:8px 0}
 .caption svg,.save svg{width:18px;height:18px}
 footer{justify-content:center;color:#9cadc9;font-size:14px;gap:14px;border-top:1px solid #293855;padding:24px 0 36px;margin-top:44px}
 footer span{color:#647cab}
@@ -120,6 +120,7 @@ dialog::backdrop{background:#030712e8}
  .play{padding:11px 15px}
  .prints{gap:14px}
  .caption{padding:8px 12px 10px}
+ h3{font-size:17px}
  .party{width:56%}
 }
 @media(max-width:680px){
@@ -141,8 +142,8 @@ dialog::backdrop{background:#030712e8}
  .prints{grid-template-columns:1fr;gap:20px}
  section+section{margin-top:32px}
  .caption{padding:8px 14px 11px}
- .toolbar{padding:8px;gap:6px}
- .toolbar button{font-size:15px;padding:9px 7px}
+ .toolbar{padding:8px;gap:6px;justify-content:center}
+ .toolbar button{font-size:14px;padding:9px 7px}
  .save{font-size:13px;gap:4px}
  footer{font-size:12px;gap:8px;margin-top:28px}
 }
@@ -156,7 +157,7 @@ dialog::backdrop{background:#030712e8}
  h2{font-size:21px}
  .size{font-size:11px}
  .platform{padding:12px 10px}
- .toolbar{justify-content:center}
+ h3{font-size:16px}
 }
 @media(prefers-reduced-motion:reduce){
  .sky::before,.sky::after{animation:none}
