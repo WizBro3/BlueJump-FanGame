@@ -2,7 +2,7 @@
 
 # 하로하 대작전 · 블기단 마을
 
-**[지금 브라우저에서 플레이하기](https://wizbro3.github.io/BlueJump-FanGame/)**　·　[앱과 4K 바탕화면 받기](https://github.com/WizBro3/BlueJump-FanGame/releases/latest)
+**[지금 브라우저에서 플레이하기](https://wizbro3.github.io/BlueJump-FanGame/)**　·　[앱과 4K 바탕화면 받기](https://wizbro3.github.io/BlueJump-FanGame/downloads/)
 
 [![노을 진 숲에서 모닥불을 피우고 출동을 준비하는 블루점프 일곱 멤버](campfire-preview.png)](https://wizbro3.github.io/BlueJump-FanGame/)
 
@@ -40,7 +40,7 @@
 
 **모닥불 앞에서**　3840 × 2160 PNG　[그림만 받기](https://github.com/WizBro3/BlueJump-FanGame/releases/latest/download/BlueJump-Campfire-4K.png)　·　[이름표 버전 받기](https://github.com/WizBro3/BlueJump-FanGame/releases/latest/download/BlueJump-Campfire-4K-Names.png)
 
-실행 방법과 파일별 SHA-256은 [최신 릴리스](https://github.com/WizBro3/BlueJump-FanGame/releases/latest)에서 확인하세요.
+바탕화면 미리보기와 설치 안내, 파일별 SHA-256은 [다운로드 페이지](https://wizbro3.github.io/BlueJump-FanGame/downloads/)에서 확인하세요.
 
 ---
 
