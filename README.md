@@ -38,7 +38,7 @@
 
 [Windows 포터블 EXE](https://github.com/WizBro3/BlueJump-FanGame/releases/latest/download/BlueJump-Windows-x64.exe)　·　[Linux AppImage](https://github.com/WizBro3/BlueJump-FanGame/releases/latest/download/BlueJump-Linux-x86_64.AppImage)　·　[Android APK](https://github.com/WizBro3/BlueJump-FanGame/releases/latest/download/BlueJump-Android-arm64.apk)
 
-**모닥불 앞에서**　3840 × 2160 PNG　[그림만 받기](https://github.com/WizBro3/BlueJump-FanGame/releases/latest/download/BlueJump-Campfire-4K.png)　·　[이름표 버전 받기](https://github.com/WizBro3/BlueJump-FanGame/releases/latest/download/BlueJump-Campfire-4K-Names.png)
+**4K 바탕화면**　3840 × 2160 PNG　[블루점프 파티](https://github.com/WizBro3/BlueJump-FanGame/releases/latest/download/BlueJump-Campfire-4K.png)　·　[블루점프 파티 (이름표)](https://github.com/WizBro3/BlueJump-FanGame/releases/latest/download/BlueJump-Campfire-4K-Names.png)
 
 바탕화면 미리보기와 설치 안내, 파일별 SHA-256은 [다운로드 페이지](https://wizbro3.github.io/BlueJump-FanGame/downloads/)에서 확인하세요.
 
